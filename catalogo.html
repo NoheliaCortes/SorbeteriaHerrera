@@ -7,28 +7,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@300;400;700&family=Pacifico&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/styles.css">
-     <link rel="stylesheet" href="/css/catalogo.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <script src="js/navbar.js" defer></script>
     
 </head>
 <body>
 
-    <!-- ====== ENCABEZADO CATÁLOGO (Estilo Inicio Simplificado) ====== -->
-<header class="encabezado-catalogo" id="encabezado-catalogo">
-    <div class="contenedor encabezado-contenido">
-        <!-- Mismo logo que en el inicio -->
-        <a href="index.html" class="logo-marca">
-            Sorbetería <span>Herrera</span>
-        </a>
-        
-        <!-- Botón de regreso estilizado -->
-        <a href="index.html" class="enlace-volver">
-            <span class="flecha">←</span> 
-            <span class="texto-volver">Volver al Inicio</span>
-        </a>
-    </div>
-</header>
-<!-- ====== FIN ENCABEZADO ====== -->
+    <div data-site-navbar data-page="catalogo"></div>
 
     <main>
         <!-- 2. HERO DE SABORES -->
@@ -499,21 +486,6 @@
             </div>
         </div>
     </footer>
-
-    <script>
-    // Efecto de scroll en el encabezado del catálogo
-    const encabezadoCatalogo = document.getElementById('encabezado-catalogo');
-    
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            encabezadoCatalogo.classList.add('scrolled');
-        } else {
-            encabezadoCatalogo.classList.remove('scrolled');
-        }
-    });
-</script>
-
-
 
 </body>
 </html>

@@ -1,0 +1,25 @@
+/* Ajustes compartidos del componente de navegación. */
+.encabezado {
+    background-color: rgba(255, 253, 247, 0.96);
+    box-shadow: 0 4px 20px var(--color-sombra);
+}
+
+.enlace-nav.activo::after,
+.enlace-nav[aria-current="page"]::after {
+    width: 100%;
+}
+
+.menu-movil-toggle {
+    border: 0;
+    background: transparent;
+    padding: 0.25rem 0.5rem;
+    line-height: 1;
+}
+
+.menu-movil-toggle:focus-visible,
+.enlace-nav:focus-visible,
+.logo-marca:focus-visible {
+    outline: 3px solid var(--color-vainilla);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
