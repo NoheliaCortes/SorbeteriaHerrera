@@ -1,0 +1,30 @@
+.pagina-hero {
+    padding: 9rem 0 3.5rem;
+    text-align: center;
+    background: linear-gradient(135deg, #fff8e1 0%, var(--color-fondo) 100%);
+}
+
+.pagina-hero .etiqueta-tradicion { margin-inline: auto; }
+.pagina-hero .titulo-hero-sabores { margin-bottom: 0.75rem; }
+.pagina-hero .titulo-hero-sabores span { color: var(--color-coral); font-family: var(--fuente-acento); }
+.seccion-pagina { padding: clamp(3rem, 7vw, 6rem) 0; }
+.bloque-narrativo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.bloque-narrativo h2, .tarjeta-historia h2, .contenido-ubicacion h2 { color: var(--color-texto-principal); font-family: var(--fuente-titulos); }
+.bloque-narrativo p, .tarjeta-historia p { color: var(--color-texto-suave); line-height: 1.75; }
+.espacio-fotografia, .mapa-pendiente { min-height: 300px; display: grid; place-items: center; padding: 1.5rem; text-align: center; color: var(--color-texto-suave); background: linear-gradient(135deg, rgba(0,194,150,.12), rgba(250,137,123,.15)); border: 2px dashed rgba(74,59,50,.22); border-radius: var(--radio-borde-grande); }
+.tarjetas-historia { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem; }
+.tarjeta-historia { padding: 2rem; border-radius: var(--radio-borde-grande); background: var(--color-blanco); box-shadow: 0 10px 30px var(--color-sombra); }
+.tarjeta-historia .icono-paso { text-align: center; }
+.titulo-seccion-centro { text-align: center; font: 600 clamp(2rem, 4vw, 2.7rem) var(--fuente-titulos); color: var(--color-texto-principal); }
+.intro-ubicaciones { max-width: 600px; margin: 0 auto 2.5rem; text-align: center; color: var(--color-texto-suave); }
+.tarjetas-ubicaciones { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: stretch; }
+.tarjeta-ubicacion { overflow: hidden; border-radius: var(--radio-borde-grande); background: var(--color-fondo); box-shadow: 0 10px 30px var(--color-sombra); }
+.foto-sucursal { min-height: 220px; border: 0; border-radius: 0; }
+.contenido-ubicacion { padding: 1.5rem; }
+.contenido-ubicacion dl { display: grid; gap: 1rem; }
+.contenido-ubicacion dl div { padding: .9rem 1rem; border-radius: 12px; background: var(--color-blanco); }
+.contenido-ubicacion dt { color: var(--color-texto-principal); font-weight: 700; }
+.contenido-ubicacion dd { margin: .2rem 0 0; color: var(--color-texto-suave); }
+.enlace-mapa-pendiente { opacity: .65; cursor: default; }
+.mapa-pendiente { min-height: 100%; background-color: #f1eee8; }
+@media (max-width: 768px) { .bloque-narrativo, .tarjetas-historia, .tarjetas-ubicaciones { grid-template-columns: 1fr; } .mapa-pendiente { min-height: 260px; } }

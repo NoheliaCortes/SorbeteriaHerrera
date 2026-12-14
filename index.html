@@ -10,27 +10,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@300;400;700&family=Pacifico&display=swap" rel="stylesheet">
     <!-- Estilos CSS -->
-    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <script src="js/navbar.js" defer></script>
     
 </head>
 <body>
 
-    <!-- 1. ENCABEZADO -->
-    <header class="encabezado" id="inicio">
-        <div class="contenedor encabezado-contenido">
-            <a href="#" class="logo-marca">
-                Sorbetería <span>Herrera</span>
-            </a>
-            <div class="menu-movil-toggle" onclick="alternarMenu()">☰</div>
-            <nav class="navegacion-menu" id="nav-menu">
-                <a href="#inicio" class="enlace-nav">Inicio</a>
-                <a href="#productos" class="enlace-nav">Lineas</a>
-                <a href="#nosotros" class="enlace-nav">Historia</a>
-                <a href="#contacto" class="enlace-nav">Contacto</a>
-                <a href="/catalogo.html" class="boton boton-nav-cta">Ver catalogo</a>
-            </nav>
-        </div>
-    </header>
+    <div data-site-navbar data-page="inicio"></div>
 
     <!-- 2. HERO -->
     <section class="seccion-hero">
@@ -53,7 +40,7 @@
             <div class="contenedor-imagen-hero elemento-aparece">
                 <div class="forma-blob-hero"></div>
                 <!-- Imagen placeholder de alta calidad -->
-                <img src="/images/hero3.png" alt="Sorbetes artesanales de colores" class="imagen-principal-hero">
+                <img src="images/hero3.png" alt="Sorbetes artesanales de colores" class="imagen-principal-hero">
             </div>
         </div>
     </section>
@@ -107,7 +94,7 @@
                 <article class="tarjeta-sabor">
                     <div class="contenedor-imagen-tarjeta">
                         <span class="etiqueta-categoria">Clásicos</span>
-                        <img src="/images/Trad.png" alt="Sorbetes Frutales">
+                        <img src="images/Trad.png" alt="Sorbetes Frutales">
                     </div>
                     <div class="contenido-tarjeta">
                         <h3 class="titulo-sabor">Frutales Tradicionales</h3>
@@ -120,7 +107,7 @@
                 <article class="tarjeta-sabor">
                     <div class="contenedor-imagen-tarjeta">
                         <span class="etiqueta-categoria">Favoritos</span>
-                        <img src="/images/light.png" alt="Especialidades">
+                        <img src="images/light.png" alt="Especialidades">
                     </div>
                     <div class="contenido-tarjeta">
                         <h3 class="titulo-sabor">Especialidades Herrera</h3>
@@ -133,7 +120,7 @@
                 <article class="tarjeta-sabor">
                     <div class="contenedor-imagen-tarjeta">
                         <span class="etiqueta-categoria">Nuevos</span>
-                        <img src="/images/nieves.png" alt="Temporada">
+                        <img src="images/nieves.png" alt="Temporada">
                     </div>
                     <div class="contenido-tarjeta">
                         <h3 class="titulo-sabor">Edición de Temporada</h3>
@@ -146,7 +133,7 @@
                 <article class="tarjeta-sabor">
                     <div class="contenedor-imagen-tarjeta">
                         <span class="etiqueta-categoria">Light</span>
-                        <img src="/images/fantasia.png" alt="Línea Vitalidad">
+                        <img src="images/fantasia.png" alt="Línea Vitalidad">
                     </div>
                     <div class="contenido-tarjeta">
                         <h3 class="titulo-sabor">Línea Vitalidad</h3>
@@ -192,7 +179,7 @@
         <div class="contenedor grid-nosotros">
             <div class="contenedor-foto-historia">
                 <div class="marco-foto">
-                    <img src="/images/local.png" alt="Taller artesanal familiar">
+                    <img src="images/local.png" alt="Taller artesanal familiar">
                 </div>
                 <div class="sello-flotante animacion-flotante">
                     <span class="sello-texto-peq">Desde</span>
@@ -329,21 +316,5 @@
         </div>
     </footer>
 
-    <script>
-        // Script simple para manejar el menú sticky y el toggle móvil
-        window.addEventListener('scroll', function() {
-            const header = document.querySelector('.encabezado');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        function alternarMenu() {
-            const menu = document.getElementById('nav-menu');
-            menu.classList.toggle('activo');
-        }
-    </script>
 </body>
 </html>
